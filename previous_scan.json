@@ -1,6 +1,6 @@
 {
-  "run_time": "2026-11-28 23:50 IST",
-  "run_epoch": 1795890052.2924118,
+  "run_time": "2026-11-29 18:01 IST",
+  "run_epoch": 1795955467.7797697,
   "tickers": {
     "STLNETWORK": {
       "name": "STL Networks Ltd",
@@ -181,6 +181,13 @@
       "name": "Avt Natural Products Limited",
       "sector": null,
       "close": 100.25,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "TECHM": {
+      "name": "Tech Mahindra Limited",
+      "sector": null,
+      "close": 1813.9,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -400,13 +407,6 @@
       "close": 119.09,
       "flag": "Away",
       "trend_template_score": "0/8"
-    },
-    "TECHM": {
-      "name": "Tech Mahindra Limited",
-      "sector": null,
-      "close": 1813.9,
-      "flag": "Away",
-      "trend_template_score": "2/8"
     }
   }
 }
