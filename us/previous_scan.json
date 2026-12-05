@@ -1,6 +1,6 @@
 {
-  "run_time": "2026-12-05 02:52 IST",
-  "run_epoch": 1796419328.2255967,
+  "run_time": "2026-12-05 08:06 IST",
+  "run_epoch": 1796438198.719293,
   "tickers": {
     "SN": {
       "name": "SharkNinja, Inc.",
@@ -131,7 +131,7 @@
     "CBOE": {
       "name": "Cboe Global Markets Inc",
       "sector": "Finance",
-      "close": 370.75,
+      "close": 371.25,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
