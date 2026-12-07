@@ -1,102 +1,102 @@
 {
-  "run_time": "2026-12-07 00:20 IST",
-  "run_epoch": 1796583031.2571204,
+  "run_time": "2026-12-07 19:40 IST",
+  "run_epoch": 1796652649.6659365,
   "tickers": {
     "PWL": {
       "name": "Physicswallah Ltd",
       "sector": null,
-      "close": 139.08,
+      "close": 138.29,
       "flag": "Trend",
       "trend_template_score": "8/8"
+    },
+    "GROWW": {
+      "name": "Billionbrains Garage Ventures Ltd",
+      "sector": null,
+      "close": 236.34,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "WEWORK": {
+      "name": "Wework India Management Ltd",
+      "sector": null,
+      "close": 714,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
     },
     "STLNETWORK": {
       "name": "STL Networks Ltd",
       "sector": null,
-      "close": 46.06,
+      "close": 45.81,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "SHREEJISPG": {
       "name": "Shreeji Shipping Global Ltd",
       "sector": null,
-      "close": 929.7,
+      "close": 929.9,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "HILINFRA": {
       "name": "HILINFRA",
       "sector": null,
-      "close": 88.31,
+      "close": 88.65,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
-    "LOTUSDEV": {
-      "name": "Sri Lotus Developers & Realty Ltd",
+    "THELEELA": {
+      "name": "Leela Palaces Hotels & Resorts Ltd",
       "sector": null,
-      "close": 234.98,
+      "close": 703.85,
       "flag": "Trend",
       "trend_template_score": "8/8"
-    },
-    "ATHERENERG": {
-      "name": "Ather Energy Ltd",
-      "sector": null,
-      "close": 1947,
-      "flag": "Trend",
-      "trend_template_score": "8/8"
-    },
-    "SETL": {
-      "name": "Standard Enginnering Technology Ltd",
-      "sector": null,
-      "close": 413.45,
-      "flag": "Trend",
-      "trend_template_score": "7/8"
     },
     "UNIMECH": {
       "name": "Unimech Aerospace and Manufacturing Ltd",
       "sector": null,
-      "close": 1902.7,
+      "close": 1952,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "SAILIFE": {
       "name": "Sai Life Sciences Ltd",
       "sector": null,
-      "close": 1864.8,
+      "close": 1982.3,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
-    "ROSSTECH": {
-      "name": "Rossell Techsys Ltd",
+    "UYFINCORP": {
+      "name": "U. Y. Fincorp Ltd",
       "sector": null,
-      "close": 1535.2,
+      "close": 30.51,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "KROSS": {
       "name": "Kross Ltd",
       "sector": null,
-      "close": 283.6,
+      "close": 278.9,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
-    "JYOTICNC": {
-      "name": "Jyoti CNC Automation Ltd",
+    "SMALLCAP": {
+      "name": "Mirae Asset Nifty Smallcap 250 Momen.Quali. 100ETF",
       "sector": null,
-      "close": 1119.3,
+      "close": 48.99,
       "flag": "Trend",
-      "trend_template_score": "8/8"
+      "trend_template_score": "7/8"
+    },
+    "HAPPYFORGE": {
+      "name": "Happy Forgings Ltd",
+      "sector": null,
+      "close": 1934,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
     },
     "HEALTHIETF": {
       "name": "ICICI Prudential Healthcare ETF",
       "sector": null,
-      "close": 187.29,
-      "flag": "Trend",
-      "trend_template_score": "8/8"
-    },
-    "YATHARTH": {
-      "name": "Yatharth Hospital & Trauma Care Services Ltd",
-      "sector": null,
-      "close": 1145.4,
+      "close": 189.68,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -110,464 +110,639 @@
     "AEROENTER": {
       "name": "Aeroflex Enterprises Ltd",
       "sector": null,
-      "close": 130.31,
+      "close": 132.11,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
     "PPLPHARMA": {
       "name": "Piramal Pharma Ltd",
       "sector": null,
-      "close": 249.01,
+      "close": 255.08,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "SYRMA": {
       "name": "Syrma SGS Technology Ltd",
       "sector": null,
-      "close": 1608.3,
+      "close": 1660,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "DCMSRIND": {
       "name": "DCM Shriram Industries Ltd",
       "sector": null,
-      "close": 66.37,
+      "close": 69.67,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
     "ANANDRATHI": {
       "name": "Anand Rathi Wealth Ltd",
       "sector": null,
-      "close": 2436,
+      "close": 2440,
       "flag": "Trend",
       "trend_template_score": "8/8"
+    },
+    "NYKAA": {
+      "name": "FSN E-Commerce Ventures Ltd",
+      "sector": null,
+      "close": 363,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
     },
     "ACUTAAS": {
       "name": "Acutaas Chemicals Ltd",
       "sector": null,
-      "close": 4179.9,
+      "close": 4337,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
-    "NUVOCO": {
-      "name": "Nuvoco Vistas Corporation Ltd",
+    "DEVYANI": {
+      "name": "Devyani International Ltd",
       "sector": null,
-      "close": 361.1,
+      "close": 126.93,
       "flag": "Trend",
-      "trend_template_score": "8/8"
+      "trend_template_score": "7/8"
     },
     "ETERNAL": {
       "name": "Eternal Ltd",
       "sector": null,
-      "close": 371.45,
+      "close": 379,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "PHARMABEES": {
       "name": "Nippon India NIFTY Pharma ETF Growth Plan",
       "sector": null,
-      "close": 30.79,
-      "flag": "Trend",
-      "trend_template_score": "8/8"
-    },
-    "SHYAMMETL": {
-      "name": "Shyam Metalics & Energy Ltd",
-      "sector": null,
-      "close": 1344.4,
+      "close": 31.18,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "SONACOMS": {
       "name": "Sona BLW Precision Forgings Ltd",
       "sector": null,
-      "close": 958.5,
+      "close": 979,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "BECTORFOOD": {
       "name": "Mrs Bectors Food Specialities Ltd",
       "sector": null,
-      "close": 223.52,
+      "close": 234.74,
       "flag": "Trend",
       "trend_template_score": "6/8"
+    },
+    "RBA": {
+      "name": "Restaurant Brands Asia Ltd",
+      "sector": null,
+      "close": 96.12,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
+    },
+    "GLAND": {
+      "name": "Gland Pharma Ltd",
+      "sector": null,
+      "close": 3452.3,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "NEOGEN": {
+      "name": "Neogen Chemicals Ltd",
+      "sector": null,
+      "close": 3025,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
     },
     "MARINE": {
       "name": "Marine Electricals (India) Ltd",
       "sector": null,
-      "close": 441.5,
+      "close": 448.65,
       "flag": "Trend",
       "trend_template_score": "7/8"
+    },
+    "VARROC": {
+      "name": "Varroc Engineering Ltd",
+      "sector": null,
+      "close": 815,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
+    },
+    "APOLLO": {
+      "name": "Apollo Micro Systems Ltd",
+      "sector": null,
+      "close": 441.75,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "OPTIEMUS": {
+      "name": "Optiemus Infracom Ltd",
+      "sector": null,
+      "close": 782.25,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
     },
     "LAURUSLABS": {
       "name": "Laurus Labs Limited",
       "sector": null,
-      "close": 2592,
+      "close": 2752,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
-    "PARAGMILK": {
-      "name": "Parag Milk Foods Limited",
+    "LTTS": {
+      "name": "L&t Technology Services Limited",
       "sector": null,
-      "close": 357.3,
+      "close": 4503.9,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "VRLLOG": {
       "name": "Vrl Logistics Limited",
       "sector": null,
-      "close": 335.65,
+      "close": 336.4,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "MENONBE": {
       "name": "Menon Bearings Limited",
       "sector": null,
-      "close": 338.4,
+      "close": 344.25,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "APLLTD": {
       "name": "Alembic Pharmaceuticals Limited",
       "sector": null,
-      "close": 1033.2,
+      "close": 1050,
       "flag": "Trend",
       "trend_template_score": "8/8"
+    },
+    "FILATEX": {
+      "name": "Filatex India Limited",
+      "sector": null,
+      "close": 116.76,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "PENIND": {
+      "name": "Pennar Industries Limited",
+      "sector": null,
+      "close": 174.5,
+      "flag": "Trend",
+      "trend_template_score": "6/8"
     },
     "TI": {
       "name": "Tilaknagar Industries Limited",
       "sector": null,
-      "close": 548.9,
+      "close": 570.85,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
-    "MOTILALOFS": {
-      "name": "Motilal Oswal Financial Services Limited",
+    "ADANIPORTS": {
+      "name": "Adani Ports And Special Economic Zone Limited",
       "sector": null,
-      "close": 1240.7,
+      "close": 1922.5,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "KPRMILL": {
       "name": "K.p.r. Mill Limited",
       "sector": null,
-      "close": 1211,
+      "close": 1212.2,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
     "SMSPHARMA": {
       "name": "Sms Pharmaceuticals Limited",
       "sector": null,
-      "close": 508.1,
+      "close": 503.3,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "FSL": {
       "name": "Firstsource Solutions Limited",
       "sector": null,
-      "close": 292.25,
+      "close": 297.15,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
     "UNOMINDA": {
       "name": "Uno Minda Ltd",
       "sector": null,
-      "close": 1409,
+      "close": 1419.9,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "AVTNPL": {
       "name": "Avt Natural Products Limited",
       "sector": null,
-      "close": 106.6,
+      "close": 106.27,
       "flag": "Trend",
       "trend_template_score": "8/8"
+    },
+    "TANLA": {
+      "name": "Tanla Solutions Limited",
+      "sector": null,
+      "close": 675.05,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "MMFL": {
+      "name": "Mm Forgings Limited",
+      "sector": null,
+      "close": 682.05,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
+    },
+    "NAUKRI": {
+      "name": "Info Edge (india) Limited",
+      "sector": null,
+      "close": 1232,
+      "flag": "Trend",
+      "trend_template_score": "6/8"
+    },
+    "TALBROAUTO": {
+      "name": "Talbros Automotive Components Limited",
+      "sector": null,
+      "close": 411.95,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
     },
     "KAMDHENU": {
       "name": "Kamdhenu Limited",
       "sector": null,
-      "close": 38.03,
+      "close": 38.17,
       "flag": "Trend",
       "trend_template_score": "7/8"
-    },
-    "UTTAMSUGAR": {
-      "name": "Uttam Sugar Mills Limited",
-      "sector": null,
-      "close": 405.1,
-      "flag": "Trend",
-      "trend_template_score": "8/8"
     },
     "PVRINOX": {
       "name": "PVR Inox Ltd",
       "sector": null,
-      "close": 1681,
+      "close": 1695.6,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "63MOONS": {
       "name": "63 Moons Technologies Ltd",
       "sector": null,
-      "close": 893,
+      "close": 893.1,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "TEXINFRA": {
+      "name": "Texmaco Infrastructure & Holdings Limited",
+      "sector": null,
+      "close": 125.96,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "COFORGE": {
+      "name": "Coforge (Niit Tech) Ltd",
+      "sector": null,
+      "close": 2252,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "RKFORGE": {
       "name": "Ramkrishna Forgings Limited",
       "sector": null,
-      "close": 802.45,
+      "close": 820.25,
       "flag": "Trend",
-      "trend_template_score": "7/8"
+      "trend_template_score": "8/8"
     },
-    "SIMPLEXINF": {
-      "name": "Simplex Infrastructures Limited",
+    "POONAWALLA": {
+      "name": "Poonawalla Fincorp Ltd",
       "sector": null,
-      "close": 301.25,
+      "close": 507,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "WELSPUNLIV": {
+      "name": "Welspun Living Ltd",
+      "sector": null,
+      "close": 284.95,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "AARTIDRUGS": {
       "name": "Aarti Drugs Limited",
       "sector": null,
-      "close": 494.6,
+      "close": 511.95,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "RADICO": {
+      "name": "Radico Khaitan Limited",
+      "sector": null,
+      "close": 4652,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
+    },
+    "ICICIBANK": {
+      "name": "Icici Bank Limited",
+      "sector": null,
+      "close": 1652.2,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "AEGISLOG": {
       "name": "Aegis Logistics Ltd",
       "sector": null,
-      "close": 1399.5,
+      "close": 1408.6,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "INDHOTEL": {
       "name": "The Indian Hotels Company Limited",
       "sector": null,
-      "close": 905.85,
+      "close": 906.9,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "TIPSMUSIC": {
       "name": "Tips Music Ltd",
       "sector": null,
-      "close": 812.85,
+      "close": 809.2,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "HIKAL": {
       "name": "Hikal Limited",
       "sector": null,
-      "close": 227.78,
+      "close": 228.41,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "TFCILTD": {
       "name": "Tourism Finance Corporation Of India Limited",
       "sector": null,
-      "close": 174.6,
+      "close": 175.82,
       "flag": "Trend",
       "trend_template_score": "8/8"
+    },
+    "MOTHERSON": {
+      "name": "Samvardhana Motherson International Ltd",
+      "sector": null,
+      "close": 167,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
+    },
+    "ZYDUSLIFE": {
+      "name": "Zydus Lifesciences Ltd",
+      "sector": null,
+      "close": 1205,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
+    },
+    "ENGINERSIN": {
+      "name": "Engineers India Limited",
+      "sector": null,
+      "close": 302.1,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "MARICO": {
+      "name": "Marico Limited",
+      "sector": null,
+      "close": 941.75,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "BHEL": {
+      "name": "Bharat Heavy Electricals Limited",
+      "sector": null,
+      "close": 433.95,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
+    },
+    "LENSKART": {
+      "name": "Lenskart Solutions Ltd",
+      "sector": null,
+      "close": 719.6,
+      "flag": "Watch",
+      "trend_template_score": "7/8"
     },
     "LGEINDIA": {
       "name": "LG Electronics India Ltd",
       "sector": null,
-      "close": 1755.8,
+      "close": 1733.2,
       "flag": "Watch",
       "trend_template_score": "7/8"
-    },
-    "CPPLUS": {
-      "name": "Aditya Infotech Ltd",
-      "sector": null,
-      "close": 4194,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
     },
     "RAYMONDREL": {
       "name": "Raymond Realty Ltd",
       "sector": null,
-      "close": 632.4,
+      "close": 625.5,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
+    },
+    "ATHERENERG": {
+      "name": "Ather Energy Ltd",
+      "sector": null,
+      "close": 1936.7,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "PROTEAN": {
       "name": "Protean eGov Technologies Ltd",
       "sector": null,
-      "close": 679.7,
+      "close": 689.6,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "BALUFORGE": {
       "name": "Balu Forge Industries Ltd",
       "sector": null,
-      "close": 519.1,
+      "close": 512.35,
+      "flag": "Watch",
+      "trend_template_score": "7/8"
+    },
+    "MOREALTY": {
+      "name": "Motilal Oswal Nifty Realty ETF",
+      "sector": null,
+      "close": 93.9,
+      "flag": "Watch",
+      "trend_template_score": "7/8"
+    },
+    "ENTERO": {
+      "name": "Entero Healthcare Solutions Ltd",
+      "sector": null,
+      "close": 1773.2,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
     "COMSYN": {
       "name": "Commercial Syn Bags Ltd",
       "sector": null,
-      "close": 255.8,
+      "close": 253.2,
+      "flag": "Watch",
+      "trend_template_score": "7/8"
+    },
+    "ASKAUTOLTD": {
+      "name": "ASK Automotive Ltd",
+      "sector": null,
+      "close": 618.5,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
     "JSWINFRA": {
       "name": "JSW Infrastructure Ltd",
       "sector": null,
-      "close": 353.1,
+      "close": 345.05,
       "flag": "Watch",
       "trend_template_score": "7/8"
+    },
+    "YATHARTH": {
+      "name": "Yatharth Hospital & Trauma Care Services Ltd",
+      "sector": null,
+      "close": 1097.5,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
     },
     "ROLEXRINGS": {
       "name": "Rolex Rings Ltd",
       "sector": null,
-      "close": 185.41,
+      "close": 186.1,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
     "ALIVUS": {
       "name": "Alivus Life Sciences Ltd",
       "sector": null,
-      "close": 1400.4,
+      "close": 1403.7,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
-    "WESTLIFE": {
-      "name": "Westlife Foodworld Ltd",
+    "PRINCEPIPE": {
+      "name": "Prince Pipes & Fittings Ltd",
       "sector": null,
-      "close": 619.4,
+      "close": 278.85,
       "flag": "Watch",
-      "trend_template_score": "8/8"
+      "trend_template_score": "7/8"
     },
     "KRISHANA": {
       "name": "Krishana Phoschem Ltd",
       "sector": null,
-      "close": 244.2,
+      "close": 243.06,
       "flag": "Watch",
       "trend_template_score": "8/8"
+    },
+    "PNBHOUSING": {
+      "name": "Pnb Housing Finance Limited",
+      "sector": null,
+      "close": 1148.9,
+      "flag": "Watch",
+      "trend_template_score": "7/8"
     },
     "MBAPL": {
       "name": "Madhya Bharat Agro Products Ltd",
       "sector": null,
-      "close": 194.94,
+      "close": 194.72,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "INDIGO": {
       "name": "Interglobe Aviation Limited",
       "sector": null,
-      "close": 5563.5,
+      "close": 5580,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "MINDACORP": {
       "name": "Minda Corporation Limited",
       "sector": null,
-      "close": 707.3,
+      "close": 699.35,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
-    "ONELIFECAP": {
-      "name": "Onelife Capital Advisors Limited",
+    "MOTILALOFS": {
+      "name": "Motilal Oswal Financial Services Limited",
       "sector": null,
-      "close": 61.77,
+      "close": 1223.9,
       "flag": "Watch",
       "trend_template_score": "8/8"
-    },
-    "PERSISTENT": {
-      "name": "Persistent Systems Limited",
-      "sector": null,
-      "close": 6160,
-      "flag": "Watch",
-      "trend_template_score": "6/8"
     },
     "DLF": {
       "name": "Dlf Limited",
       "sector": null,
-      "close": 799,
+      "close": 786,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "LUMAXTECH": {
       "name": "Lumax Auto Technologies Limited",
       "sector": null,
-      "close": 2339.3,
+      "close": 2299,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
-    "TANLA": {
-      "name": "Tanla Solutions Limited",
+    "ASTRAMICRO": {
+      "name": "Astra Microwave Products Limited",
       "sector": null,
-      "close": 643.3,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "POONAWALLA": {
-      "name": "Poonawalla Fincorp Ltd",
-      "sector": null,
-      "close": 496,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "CEMPRO": {
-      "name": "Cemindia Projects Ltd",
-      "sector": null,
-      "close": 1281.6,
+      "close": 1680.7,
       "flag": "Watch",
       "trend_template_score": "7/8"
+    },
+    "SIMPLEXINF": {
+      "name": "Simplex Infrastructures Limited",
+      "sector": null,
+      "close": 293.75,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
     },
     "KAJARIACER": {
       "name": "Kajaria Ceramics Limited",
       "sector": null,
-      "close": 1207.2,
+      "close": 1203,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
     "BAJFINANCE": {
       "name": "Bajaj Finance Limited",
       "sector": null,
-      "close": 1060.5,
+      "close": 1087.9,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
     "SAREGAMA": {
       "name": "Saregama India Limited",
       "sector": null,
-      "close": 615.65,
+      "close": 589.35,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
+    },
+    "ORIENTHOT": {
+      "name": "Oriental Hotels Limited",
+      "sector": null,
+      "close": 178.94,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "ALEMBICLTD": {
       "name": "Alembic Limited",
       "sector": null,
-      "close": 105.11,
+      "close": 105.63,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
     "KRBL": {
       "name": "Krbl Limited",
       "sector": null,
-      "close": 414.45,
+      "close": 413.4,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
-    "ZYDUSLIFE": {
-      "name": "Zydus Lifesciences Ltd",
+    "TVSMOTOR": {
+      "name": "Tvs Motor Company Limited",
       "sector": null,
-      "close": 1188,
+      "close": 4365,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
-    "ENGINERSIN": {
-      "name": "Engineers India Limited",
+    "CCAVENUE": {
+      "name": "AvenuesAI Ltd",
       "sector": null,
-      "close": 299.05,
-      "flag": "Watch",
-      "trend_template_score": "7/8"
-    },
-    "NAUKRI": {
-      "name": "Info Edge (india) Limited",
-      "sector": null,
-      "close": 1207.4,
+      "close": 125.92,
       "flag": "Away",
-      "trend_template_score": "5/8"
+      "trend_template_score": "0/8"
     }
   }
 }
