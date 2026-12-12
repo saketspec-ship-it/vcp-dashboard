@@ -1,6 +1,6 @@
 {
-  "run_time": "2026-12-12 01:34 IST",
-  "run_epoch": 1797019497.4598882,
+  "run_time": "2026-12-12 09:05 IST",
+  "run_epoch": 1797046553.3164947,
   "tickers": {
     "MOCAPITAL": {
       "name": "Motilal Oswal Nifty Capital Market ETF",
@@ -126,7 +126,7 @@
       "sector": null,
       "close": 2440,
       "flag": "Trend",
-      "trend_template_score": "8/8"
+      "trend_template_score": "7/8"
     },
     "NYKAA": {
       "name": "FSN E-Commerce Ventures Ltd",
@@ -469,7 +469,7 @@
       "sector": null,
       "close": 1098.2,
       "flag": "Watch",
-      "trend_template_score": "8/8"
+      "trend_template_score": "7/8"
     },
     "MANKIND": {
       "name": "Mankind Pharma Ltd",
@@ -539,7 +539,7 @@
       "sector": null,
       "close": 320.05,
       "flag": "Watch",
-      "trend_template_score": "8/8"
+      "trend_template_score": "7/8"
     },
     "MINDACORP": {
       "name": "Minda Corporation Limited",
@@ -616,7 +616,7 @@
       "sector": null,
       "close": 508.1,
       "flag": "Watch",
-      "trend_template_score": "8/8"
+      "trend_template_score": "7/8"
     },
     "TRENT": {
       "name": "Trent Limited",
