@@ -1,564 +1,564 @@
 {
-  "run_time": "2026-12-15 20:34 IST",
-  "run_epoch": 1797347057.2726185,
+  "run_time": "2026-12-16 11:49 IST",
+  "run_epoch": 1797401983.9604406,
   "tickers": {
+    "AHR": {
+      "name": "American Healthcare REIT, Inc.",
+      "sector": "Finance",
+      "close": 61.86,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "BTSG": {
+      "name": "BrightSpring Health Services, Inc.",
+      "sector": "Health Services",
+      "close": 65.75,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
     "ABNB": {
       "name": "Airbnb, Inc. Class A",
       "sector": "Consumer Services",
-      "close": 184.66,
+      "close": 180.12,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "WMG": {
+      "name": "Warner Music Group Corp. Class A",
+      "sector": "Commercial Services",
+      "close": 33,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "BBIO": {
       "name": "BridgeBio Pharma, Inc.",
       "sector": "Health Technology",
-      "close": 90.66,
+      "close": 91.07,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "FOX": {
       "name": "Fox Corporation Class B",
       "sector": "Consumer Services",
-      "close": 63.39,
+      "close": 61.93,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "FOXA": {
       "name": "Fox Corporation Class A",
       "sector": "Consumer Services",
-      "close": 70.74,
+      "close": 69.32,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "GH": {
+      "name": "Guardant Health, Inc.",
+      "sector": "Health Technology",
+      "close": 167.2,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "ELAN": {
+      "name": "Elanco Animal Health, Inc.",
+      "sector": "Health Technology",
+      "close": 27.44,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "PFGC": {
       "name": "Performance Food Group Co",
       "sector": "Transportation",
-      "close": 112.475,
-      "flag": "Trend",
-      "trend_template_score": "8/8"
-    },
-    "GKOS": {
-      "name": "Glaukos Corp",
-      "sector": "Health Technology",
-      "close": 265.49,
+      "close": 111.54,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "SHOP": {
       "name": "Shopify, Inc. Class A",
       "sector": "Commercial Services",
-      "close": 169.74,
+      "close": 168.52,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "FTNT": {
+      "name": "Fortinet, Inc.",
+      "sector": "Technology Services",
+      "close": 171.6,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "VRSK": {
       "name": "Verisk Analytics, Inc.",
       "sector": "Technology Services",
-      "close": 209.96,
+      "close": 207.31,
       "flag": "Trend",
-      "trend_template_score": "8/8"
+      "trend_template_score": "7/8"
     },
-    "AWK": {
-      "name": "American Water Works Company, Inc.",
+    "BIP": {
+      "name": "Brookfield Infrastructure Partners Inc. Class A",
       "sector": "Utilities",
-      "close": 157.87,
+      "close": 46.52,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "BR": {
       "name": "Broadridge Financial Solutions, Inc.",
       "sector": "Technology Services",
-      "close": 191.09,
+      "close": 190.25,
       "flag": "Trend",
-      "trend_template_score": "8/8"
+      "trend_template_score": "7/8"
     },
     "LYV": {
       "name": "Live Nation Entertainment, Inc.",
       "sector": "Consumer Services",
-      "close": 193.6,
+      "close": 193.26,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
-    "ZBH": {
-      "name": "Zimmer Biomet Holdings, Inc.",
-      "sector": "Health Technology",
-      "close": 107.42,
+    "IBN": {
+      "name": "ICICI Bank Limited Sponsored ADR",
+      "sector": "Finance",
+      "close": 37,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "RELX": {
+      "name": "RELX PLC Sponsored ADR",
+      "sector": "Commercial Services",
+      "close": 40.82,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "INCY": {
       "name": "Incyte Corporation",
       "sector": "Health Technology",
-      "close": 120.07,
+      "close": 117.5,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "BIIB": {
+      "name": "Biogen Inc.",
+      "sector": "Health Technology",
+      "close": 294.4,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "WELL": {
       "name": "Welltower Inc.",
       "sector": "Finance",
-      "close": 255.925,
+      "close": 251.38,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "HAS": {
       "name": "Hasbro, Inc.",
       "sector": "Consumer Durables",
-      "close": 118.22,
+      "close": 116.12,
       "flag": "Trend",
       "trend_template_score": "8/8"
+    },
+    "WTRG": {
+      "name": "Essential Utilities, Inc.",
+      "sector": "Utilities",
+      "close": 46.97,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "IBM": {
+      "name": "International Business Machines Corporation",
+      "sector": "Technology Services",
+      "close": 265.64,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
     },
     "DIS": {
       "name": "Walt Disney Company",
       "sector": "Consumer Services",
-      "close": 133.35,
+      "close": 129.72,
       "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "MSI": {
+      "name": "Motorola Solutions, Inc.",
+      "sector": "Electronic Technology",
+      "close": 542.11,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "NTSK": {
+      "name": "Netskope, Inc. Class A",
+      "sector": "Technology Services",
+      "close": 34.05,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
+    },
+    "CHYM": {
+      "name": "Chime Financial, Inc. Class A",
+      "sector": "Technology Services",
+      "close": 33.34,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
+    },
+    "SAIL": {
+      "name": "SailPoint, Inc.",
+      "sector": "Technology Services",
+      "close": 24.22,
+      "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "VLTO": {
       "name": "Veralto Corporation",
       "sector": "Producer Manufacturing",
-      "close": 115.445,
+      "close": 113.61,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
+    },
+    "CART": {
+      "name": "Maplebear Inc.",
+      "sector": "Transportation",
+      "close": 56,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "SN": {
       "name": "SharkNinja, Inc.",
       "sector": "Consumer Durables",
-      "close": 245.705,
+      "close": 243.33,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
+    },
+    "RYAN": {
+      "name": "Ryan Specialty Holdings, Inc. Class A",
+      "sector": "Finance",
+      "close": 45.46,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "ROIV": {
       "name": "Roivant Sciences Ltd.",
       "sector": "Health Technology",
-      "close": 43.68,
+      "close": 43.53,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "U": {
       "name": "Unity Software, Inc.",
       "sector": "Technology Services",
-      "close": 48.49,
+      "close": 47.71,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
+    },
+    "FROG": {
+      "name": "JFrog Ltd.",
+      "sector": "Technology Services",
+      "close": 106.72,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
+    },
+    "KYMR": {
+      "name": "Kymera Therapeutics, Inc.",
+      "sector": "Health Technology",
+      "close": 152.56,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "BEKE": {
       "name": "KE Holdings, Inc. Sponsored ADR Class A",
       "sector": "Finance",
-      "close": 18.815,
+      "close": 18.58,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "RPRX": {
       "name": "Royalty Pharma Plc Class A",
       "sector": "Health Technology",
-      "close": 67.41,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "WMG": {
-      "name": "Warner Music Group Corp. Class A",
-      "sector": "Commercial Services",
-      "close": 33.34,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "NET": {
-      "name": "Cloudflare Inc Class A",
-      "sector": "Technology Services",
-      "close": 329.09,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "GH": {
-      "name": "Guardant Health, Inc.",
-      "sector": "Health Technology",
-      "close": 164.68,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "DOCU": {
-      "name": "DocuSign, Inc.",
-      "sector": "Technology Services",
-      "close": 79.33,
+      "close": 66.73,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "SPOT": {
       "name": "Spotify Technology SA",
       "sector": "Technology Services",
-      "close": 611.465,
+      "close": 612.82,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "ZS": {
       "name": "Zscaler, Inc.",
       "sector": "Technology Services",
-      "close": 253.84,
+      "close": 258.48,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "USFD": {
       "name": "US Foods Holding Corp.",
       "sector": "Distribution Services",
-      "close": 112.77,
+      "close": 109.28,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
+    },
+    "GKOS": {
+      "name": "Glaukos Corp",
+      "sector": "Health Technology",
+      "close": 261.39,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "FWONK": {
       "name": "Liberty Media Corporation Series C",
       "sector": "Consumer Services",
-      "close": 110.85,
+      "close": 109.23,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "ANET": {
       "name": "Arista Networks Inc",
       "sector": "Electronic Technology",
-      "close": 190.07,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "ALLE": {
-      "name": "Allegion Public Limited Company",
-      "sector": "Consumer Durables",
-      "close": 181.78,
+      "close": 190.48,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "CDW": {
       "name": "CDW Corporation",
       "sector": "Technology Services",
-      "close": 167.2,
+      "close": 170.33,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "PANW": {
       "name": "Palo Alto Networks, Inc.",
       "sector": "Technology Services",
-      "close": 431.855,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "TRGP": {
-      "name": "Targa Resources Corp.",
-      "sector": "Utilities",
-      "close": 298.59,
+      "close": 439.64,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "CBOE": {
       "name": "Cboe Global Markets Inc",
       "sector": "Finance",
-      "close": 367.38,
+      "close": 373.74,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "TAK": {
       "name": "Takeda Pharmaceutical Co. Ltd. Sponsored ADR",
       "sector": "Health Technology",
-      "close": 21.935,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "FTNT": {
-      "name": "Fortinet, Inc.",
-      "sector": "Technology Services",
-      "close": 169,
+      "close": 21.79,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "GMAB": {
       "name": "Genmab A/S Sponsored ADR",
       "sector": "Health Technology",
-      "close": 53.42,
+      "close": 53.23,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "V": {
       "name": "Visa Inc. Class A",
       "sector": "Finance",
-      "close": 425.57,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "BIP": {
-      "name": "Brookfield Infrastructure Partners Inc. Class A",
-      "sector": "Utilities",
-      "close": 46.425,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "AER": {
-      "name": "AerCap Holdings NV",
-      "sector": "Finance",
-      "close": 171.66,
+      "close": 417.06,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "MA": {
       "name": "Mastercard Incorporated Class A",
       "sector": "Finance",
-      "close": 652.2,
+      "close": 639.88,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "CMG": {
       "name": "Chipotle Mexican Grill, Inc.",
       "sector": "Consumer Services",
-      "close": 37.88,
+      "close": 37.1,
       "flag": "Watch",
-      "trend_template_score": "7/8"
+      "trend_template_score": "6/8"
     },
     "NDAQ": {
       "name": "Nasdaq, Inc.",
       "sector": "Finance",
-      "close": 109.69,
+      "close": 108.68,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
-    "EXEL": {
-      "name": "Exelixis, Inc.",
+    "ZBH": {
+      "name": "Zimmer Biomet Holdings, Inc.",
       "sector": "Health Technology",
-      "close": 66.47,
+      "close": 104.67,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
-    "IBN": {
-      "name": "ICICI Bank Limited Sponsored ADR",
-      "sector": "Finance",
-      "close": 37.335,
+    "EMBJ": {
+      "name": "Embraer S.A. Sponsored ADR",
+      "sector": "Electronic Technology",
+      "close": 19.36,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "EW": {
       "name": "Edwards Lifesciences Corporation",
       "sector": "Health Technology",
-      "close": 106.29,
+      "close": 104.61,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
-    "MAR": {
-      "name": "Marriott International, Inc. Class A",
-      "sector": "Consumer Services",
-      "close": 410.8,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "EL": {
-      "name": "Estee Lauder Companies Inc. Class A",
-      "sector": "Consumer Non-Durables",
-      "close": 108.14,
+    "DGX": {
+      "name": "Quest Diagnostics Incorporated",
+      "sector": "Health Services",
+      "close": 262.82,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "DLTR": {
       "name": "Dollar Tree, Inc.",
       "sector": "Retail Trade",
-      "close": 146.35,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "RELX": {
-      "name": "RELX PLC Sponsored ADR",
-      "sector": "Commercial Services",
-      "close": 41.44,
+      "close": 142.38,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "LNG": {
       "name": "Cheniere Energy, Inc.",
       "sector": "Industrial Services",
-      "close": 311.33,
+      "close": 304.16,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "RCL": {
       "name": "Royal Caribbean Group",
       "sector": "Consumer Services",
-      "close": 315.6,
+      "close": 309.47,
       "flag": "Watch",
       "trend_template_score": "7/8"
-    },
-    "BIIB": {
-      "name": "Biogen Inc.",
-      "sector": "Health Technology",
-      "close": 296.24,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
     },
     "DEO": {
       "name": "Diageo plc Sponsored ADR",
       "sector": "Consumer Non-Durables",
-      "close": 100.65,
+      "close": 100.48,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "PTC": {
       "name": "PTC Inc.",
       "sector": "Technology Services",
-      "close": 196.44,
+      "close": 196.3,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "GEN": {
       "name": "Gen Digital Inc.",
       "sector": "Technology Services",
-      "close": 30.66,
+      "close": 30.64,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "CCL": {
       "name": "Carnival Corporation Ltd.",
       "sector": "Consumer Services",
-      "close": 28.545,
+      "close": 28.31,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
     "CCEP": {
       "name": "Coca-Cola Europacific Partners plc",
       "sector": "Consumer Non-Durables",
-      "close": 116.93,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "EXPD": {
-      "name": "Expeditors International of Washington, Inc.",
-      "sector": "Transportation",
-      "close": 198.8701,
+      "close": 117.29,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "AJG": {
       "name": "Arthur J. Gallagher & Co.",
       "sector": "Finance",
-      "close": 273.735,
+      "close": 275.42,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "CAH": {
       "name": "Cardinal Health, Inc.",
       "sector": "Distribution Services",
-      "close": 264.615,
+      "close": 263.89,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "AMGN": {
       "name": "Amgen Inc.",
       "sector": "Health Technology",
-      "close": 470.56,
+      "close": 464.08,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "BRO": {
       "name": "Brown & Brown, Inc.",
       "sector": "Finance",
-      "close": 72.445,
+      "close": 72.43,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "ADP": {
       "name": "Automatic Data Processing, Inc.",
       "sector": "Technology Services",
-      "close": 304.5992,
+      "close": 300.71,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "CHD": {
       "name": "Church & Dwight Co., Inc.",
       "sector": "Consumer Non-Durables",
-      "close": 110.46,
+      "close": 109.64,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "OMC": {
       "name": "Omnicom Group Inc",
       "sector": "Commercial Services",
-      "close": 89.53,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "VTRS": {
-      "name": "Viatris, Inc.",
-      "sector": "Health Technology",
-      "close": 19.515,
+      "close": 87.65,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "MRSH": {
       "name": "Marsh & McLennan Companies, Inc.",
       "sector": "Finance",
-      "close": 207.43,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "TGT": {
-      "name": "Target Corporation",
-      "sector": "Retail Trade",
-      "close": 163.75,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "BDX": {
-      "name": "Becton, Dickinson and Company",
-      "sector": "Health Technology",
-      "close": 207.15,
+      "close": 205.82,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "LLY": {
       "name": "Eli Lilly and Company",
       "sector": "Health Technology",
-      "close": 1352.315,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "IBM": {
-      "name": "International Business Machines Corporation",
-      "sector": "Technology Services",
-      "close": 264.005,
-      "flag": "Watch",
-      "trend_template_score": "7/8"
-    },
-    "MO": {
-      "name": "Altria Group, Inc.",
-      "sector": "Consumer Non-Durables",
-      "close": 75.734,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "MMM": {
-      "name": "3M Company",
-      "sector": "Producer Manufacturing",
-      "close": 181.89,
-      "flag": "Watch",
-      "trend_template_score": "7/8"
-    },
-    "MSI": {
-      "name": "Motorola Solutions, Inc.",
-      "sector": "Electronic Technology",
-      "close": 549.85,
+      "close": 1347.48,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "SOLV": {
       "name": "Solventum Corporation",
       "sector": "Health Services",
-      "close": 86.42,
+      "close": 86.51,
       "flag": "Away",
       "trend_template_score": "7/8"
     },
     "IOT": {
       "name": "Samsara, Inc. Class A",
       "sector": "Technology Services",
-      "close": 41.46,
+      "close": 41.44,
       "flag": "Away",
       "trend_template_score": "7/8"
     },
-    "MAS": {
-      "name": "Masco Corporation",
-      "sector": "Producer Manufacturing",
-      "close": 80.6,
+    "NET": {
+      "name": "Cloudflare Inc Class A",
+      "sector": "Technology Services",
+      "close": 343.54,
+      "flag": "Away",
+      "trend_template_score": "7/8"
+    },
+    "OKTA": {
+      "name": "Okta, Inc. Class A",
+      "sector": "Technology Services",
+      "close": 206.54,
+      "flag": "Away",
+      "trend_template_score": "7/8"
+    },
+    "BAX": {
+      "name": "Baxter International Inc.",
+      "sector": "Health Technology",
+      "close": 25.62,
       "flag": "Away",
       "trend_template_score": "7/8"
     }
