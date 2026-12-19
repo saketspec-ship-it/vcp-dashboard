@@ -1,14 +1,7 @@
 {
-  "run_time": "2026-12-18 21:57 IST",
-  "run_epoch": 1797611223.3128142,
+  "run_time": "2026-12-19 15:08 IST",
+  "run_epoch": 1797673133.9616778,
   "tickers": {
-    "MOCAPITAL": {
-      "name": "Motilal Oswal Nifty Capital Market ETF",
-      "sector": null,
-      "close": 62.64,
-      "flag": "Trend",
-      "trend_template_score": "2/2"
-    },
     "MEESHO": {
       "name": "Meesho Ltd",
       "sector": null,
@@ -99,13 +92,6 @@
       "close": 701.55,
       "flag": "Trend",
       "trend_template_score": "8/8"
-    },
-    "SMALLCAP": {
-      "name": "Mirae Asset Nifty Smallcap 250 Momen.Quali. 100ETF",
-      "sector": null,
-      "close": 49.04,
-      "flag": "Trend",
-      "trend_template_score": "7/8"
     },
     "JYOTICNC": {
       "name": "Jyoti CNC Automation Ltd",
@@ -331,6 +317,13 @@
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
+    "MOCAPITAL": {
+      "name": "Motilal Oswal Nifty Capital Market ETF",
+      "sector": null,
+      "close": 62.64,
+      "flag": "Watch",
+      "trend_template_score": "2/2"
+    },
     "RPEL": {
       "name": "Raghav Productivity Enhancers Ltd",
       "sector": null,
@@ -351,6 +344,13 @@
       "close": 93.56,
       "flag": "Watch",
       "trend_template_score": "8/8"
+    },
+    "SMALLCAP": {
+      "name": "Mirae Asset Nifty Smallcap 250 Momen.Quali. 100ETF",
+      "sector": null,
+      "close": 49.04,
+      "flag": "Watch",
+      "trend_template_score": "7/8"
     },
     "CYIENTDLM": {
       "name": "Cyient DLM Ltd",
