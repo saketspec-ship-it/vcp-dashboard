@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-22 16:14 IST",
-  "run_epoch": 1797936283.7045438,
+  "run_time": "2026-12-22 23:10 IST",
+  "run_epoch": 1797961201.3138309,
   "tickers": {
     "MOCAPITAL": {
       "name": "Motilal Oswal Nifty Capital Market ETF",
       "sector": null,
-      "close": 61.7,
+      "close": 61.53,
       "flag": "Trend",
       "trend_template_score": "2/2"
     },
@@ -33,21 +33,21 @@
     "SAMBHV": {
       "name": "Sambhv Steel Tubes Ltd",
       "sector": null,
-      "close": 185,
+      "close": 184.6,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "AGARWALEYE": {
       "name": "Dr Agarwals Health Care Ltd",
       "sector": null,
-      "close": 575.05,
+      "close": 576.2,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "SANATHAN": {
       "name": "Sanathan Textiles Ltd",
       "sector": null,
-      "close": 619.45,
+      "close": 619.25,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -61,14 +61,14 @@
     "KMEW": {
       "name": "Knowledge Marine & Engineering Works Ltd",
       "sector": null,
-      "close": 726.6,
+      "close": 728.45,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "INDGN": {
       "name": "Indegene Ltd",
       "sector": null,
-      "close": 715,
+      "close": 712.15,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -82,7 +82,7 @@
     "JLHL": {
       "name": "Jupiter Life Line Hospitals Ltd",
       "sector": null,
-      "close": 307.95,
+      "close": 308.65,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -117,14 +117,14 @@
     "DBOL": {
       "name": "Dhampur Bio Organics Ltd",
       "sector": null,
-      "close": 159.5,
+      "close": 158.9,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "MWL": {
       "name": "Mangalam Worldwide Ltd",
       "sector": null,
-      "close": 41.52,
+      "close": 41.58,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
@@ -166,7 +166,7 @@
     "VSSL": {
       "name": "Vardhman Special Steels Limited",
       "sector": null,
-      "close": 419.8,
+      "close": 419.7,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
@@ -194,7 +194,7 @@
     "POONAWALLA": {
       "name": "Poonawalla Fincorp Ltd",
       "sector": null,
-      "close": 526.7,
+      "close": 528.15,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -240,13 +240,6 @@
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
-    "STLNETWORK": {
-      "name": "STL Networks Ltd",
-      "sector": null,
-      "close": 42.38,
-      "flag": "Watch",
-      "trend_template_score": "6/8"
-    },
     "REGAAL": {
       "name": "Regaal Resources Ltd",
       "sector": null,
@@ -257,7 +250,7 @@
     "EMCURE": {
       "name": "Emcure Pharmaceuticals Ltd",
       "sector": null,
-      "close": 2214,
+      "close": 2216.3,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -271,7 +264,7 @@
     "MOREALTY": {
       "name": "Motilal Oswal Nifty Realty ETF",
       "sector": null,
-      "close": 92.2,
+      "close": 92.57,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -282,10 +275,17 @@
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
+    "HDFCPVTBAN": {
+      "name": "HDFC Nifty Private Bank ETF",
+      "sector": null,
+      "close": 31.86,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
+    },
     "SPORTKING": {
       "name": "Sportking India Ltd",
       "sector": null,
-      "close": 239.8,
+      "close": 242.65,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -306,7 +306,7 @@
     "BECTORFOOD": {
       "name": "Mrs Bectors Food Specialities Ltd",
       "sector": null,
-      "close": 221.42,
+      "close": 221.21,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
@@ -327,7 +327,7 @@
     "PVTBANIETF": {
       "name": "ICICI Prudential Nifty Private Bank ETF",
       "sector": null,
-      "close": 31.52,
+      "close": 31.57,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -341,35 +341,28 @@
     "KRISHANA": {
       "name": "Krishana Phoschem Ltd",
       "sector": null,
-      "close": 244.59,
+      "close": 244.74,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "SATIN": {
       "name": "Satin Creditcare Network Limited",
       "sector": null,
-      "close": 248,
+      "close": 245.4,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "TPLPLASTEH": {
       "name": "Tpl Plastech Limited",
       "sector": null,
-      "close": 77.35,
+      "close": 76.06,
       "flag": "Watch",
       "trend_template_score": "8/8"
-    },
-    "VRLLOG": {
-      "name": "Vrl Logistics Limited",
-      "sector": null,
-      "close": 311,
-      "flag": "Watch",
-      "trend_template_score": "7/8"
     },
     "PDSL": {
       "name": "PDS Ltd",
       "sector": null,
-      "close": 450.9,
+      "close": 451,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -425,7 +418,7 @@
     "AVTNPL": {
       "name": "Avt Natural Products Limited",
       "sector": null,
-      "close": 105,
+      "close": 104.46,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -439,7 +432,7 @@
     "MMFL": {
       "name": "Mm Forgings Limited",
       "sector": null,
-      "close": 698.45,
+      "close": 698.35,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -558,7 +551,7 @@
     "HINDOILEXP": {
       "name": "Hindustan Oil Exploration Company Limited",
       "sector": null,
-      "close": 203.62,
+      "close": 203.33,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
