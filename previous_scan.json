@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-23 16:20 IST",
-  "run_epoch": 1798023055.324186,
+  "run_time": "2026-12-23 23:01 IST",
+  "run_epoch": 1798047075.0681024,
   "tickers": {
     "MOCAPITAL": {
       "name": "Motilal Oswal Nifty Capital Market ETF",
       "sector": null,
-      "close": 61.74,
+      "close": 61.75,
       "flag": "Trend",
       "trend_template_score": "2/2"
     },
@@ -61,7 +61,7 @@
     "SANATHAN": {
       "name": "Sanathan Textiles Ltd",
       "sector": null,
-      "close": 636.1,
+      "close": 637.95,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -75,7 +75,7 @@
     "MOBIKWIK": {
       "name": "One Mobikwik Systems Ltd",
       "sector": null,
-      "close": 222.51,
+      "close": 221.95,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
@@ -152,7 +152,7 @@
     "BOROLTD": {
       "name": "Borosil Ltd",
       "sector": null,
-      "close": 328.3,
+      "close": 329.25,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -166,7 +166,7 @@
     "KRISHANA": {
       "name": "Krishana Phoschem Ltd",
       "sector": null,
-      "close": 245.99,
+      "close": 246.71,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -275,10 +275,17 @@
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
+    "REGAAL": {
+      "name": "Regaal Resources Ltd",
+      "sector": null,
+      "close": 94.72,
+      "flag": "Watch",
+      "trend_template_score": "8/8"
+    },
     "ARIS": {
       "name": "Arisinfra Solutions Ltd",
       "sector": null,
-      "close": 206.4,
+      "close": 207.43,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -299,14 +306,14 @@
     "MOREALTY": {
       "name": "Motilal Oswal Nifty Realty ETF",
       "sector": null,
-      "close": 93.4,
+      "close": 93.02,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "SMALLCAP": {
       "name": "Mirae Asset Nifty Smallcap 250 Momen.Quali. 100ETF",
       "sector": null,
-      "close": 48.65,
+      "close": 48.61,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
@@ -362,7 +369,7 @@
     "MBAPL": {
       "name": "Madhya Bharat Agro Products Ltd",
       "sector": null,
-      "close": 192.83,
+      "close": 193.15,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -383,7 +390,7 @@
     "PDSL": {
       "name": "PDS Ltd",
       "sector": null,
-      "close": 454.25,
+      "close": 452.05,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -404,7 +411,7 @@
     "TI": {
       "name": "Tilaknagar Industries Limited",
       "sector": null,
-      "close": 531.4,
+      "close": 530.25,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
@@ -481,7 +488,7 @@
     "AARTIDRUGS": {
       "name": "Aarti Drugs Limited",
       "sector": null,
-      "close": 533,
+      "close": 533.45,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -516,7 +523,7 @@
     "KOPRAN": {
       "name": "Kopran Limited",
       "sector": null,
-      "close": 287.95,
+      "close": 289.1,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
@@ -551,7 +558,7 @@
     "HINDOILEXP": {
       "name": "Hindustan Oil Exploration Company Limited",
       "sector": null,
-      "close": 199.7,
+      "close": 200.16,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
