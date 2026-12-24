@@ -1,6 +1,6 @@
 {
-  "run_time": "2026-12-24 16:24 IST",
-  "run_epoch": 1798109696.7938178,
+  "run_time": "2026-12-24 22:55 IST",
+  "run_epoch": 1798133116.7594364,
   "tickers": {
     "MEESHO": {
       "name": "Meesho Ltd",
@@ -75,7 +75,7 @@
     "MANOMAY": {
       "name": "Manomay Tex India Ltd",
       "sector": null,
-      "close": 294.3,
+      "close": 292.5,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -96,7 +96,7 @@
     "VIJAYA": {
       "name": "Vijaya Diagnostic Centre Ltd",
       "sector": null,
-      "close": 1615.9,
+      "close": 1608.1,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
@@ -110,14 +110,14 @@
     "BECTORFOOD": {
       "name": "Mrs Bectors Food Specialities Ltd",
       "sector": null,
-      "close": 229.2,
+      "close": 229.16,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
     "KRISHANA": {
       "name": "Krishana Phoschem Ltd",
       "sector": null,
-      "close": 247.3,
+      "close": 247.22,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -229,14 +229,14 @@
     "HMAAGRO": {
       "name": "HMA Agro Industries Ltd",
       "sector": null,
-      "close": 38.19,
+      "close": 38.34,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "AERONEU": {
       "name": "Aeroflex Neu Ltd",
       "sector": null,
-      "close": 101,
+      "close": 101.36,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -278,7 +278,7 @@
     "ARTEMISMED": {
       "name": "Artemis Medicare Services Ltd",
       "sector": null,
-      "close": 333.75,
+      "close": 333.2,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
@@ -292,14 +292,14 @@
     "MBAPL": {
       "name": "Madhya Bharat Agro Products Ltd",
       "sector": null,
-      "close": 192.9,
+      "close": 192.28,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "MENONBE": {
       "name": "Menon Bearings Limited",
       "sector": null,
-      "close": 372.7,
+      "close": 371.5,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -376,14 +376,14 @@
     "ICIL": {
       "name": "Indo Count Industries Limited",
       "sector": null,
-      "close": 680,
+      "close": 681.85,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "DHANBANK": {
       "name": "Dhanlaxmi Bank Limited",
       "sector": null,
-      "close": 40.1,
+      "close": 40.16,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -425,7 +425,7 @@
     "ASAHIINDIA": {
       "name": "Asahi India Glass Limited",
       "sector": null,
-      "close": 1141.2,
+      "close": 1143,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
