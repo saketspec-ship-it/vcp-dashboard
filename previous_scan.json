@@ -1,6 +1,6 @@
 {
-  "run_time": "2026-12-29 17:06 IST",
-  "run_epoch": 1798544171.026664,
+  "run_time": "2026-12-29 23:43 IST",
+  "run_epoch": 1798568011.9233477,
   "tickers": {
     "GROWW": {
       "name": "Billionbrains Garage Ventures Ltd",
@@ -26,7 +26,7 @@
     "ANTHEM": {
       "name": "Anthem Biosciences Ltd",
       "sector": null,
-      "close": 1070,
+      "close": 1067.8,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -47,7 +47,7 @@
     "AGARWALEYE": {
       "name": "Dr Agarwals Health Care Ltd",
       "sector": null,
-      "close": 592.5,
+      "close": 592.7,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -69,6 +69,13 @@
       "name": "Jyoti CNC Automation Ltd",
       "sector": null,
       "close": 1184,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "HEALTHIETF": {
+      "name": "ICICI Prudential Healthcare ETF",
+      "sector": null,
+      "close": 196.27,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -166,7 +173,7 @@
     "FILATEX": {
       "name": "Filatex India Limited",
       "sector": null,
-      "close": 107.1,
+      "close": 107.67,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
@@ -243,7 +250,7 @@
     "ORIENTHOT": {
       "name": "Oriental Hotels Limited",
       "sector": null,
-      "close": 181,
+      "close": 179.89,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -285,14 +292,14 @@
     "HINDOILEXP": {
       "name": "Hindustan Oil Exploration Company Limited",
       "sector": null,
-      "close": 208.9,
+      "close": 209.39,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "MOCAPITAL": {
       "name": "Motilal Oswal Nifty Capital Market ETF",
       "sector": null,
-      "close": 61.27,
+      "close": 61.03,
       "flag": "Watch",
       "trend_template_score": "2/2"
     },
@@ -306,7 +313,7 @@
     "JAYKAY": {
       "name": "Jaykay Enterprises Ltd",
       "sector": null,
-      "close": 205.62,
+      "close": 206.22,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
@@ -355,7 +362,7 @@
     "MOREALTY": {
       "name": "Motilal Oswal Nifty Realty ETF",
       "sector": null,
-      "close": 91.52,
+      "close": 91.51,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
@@ -376,14 +383,14 @@
     "AVALON": {
       "name": "Avalon Technologies Ltd",
       "sector": null,
-      "close": 2203,
+      "close": 2196,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
     "HDFCPVTBAN": {
       "name": "HDFC Nifty Private Bank ETF",
       "sector": null,
-      "close": 31.9,
+      "close": 31.87,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -397,14 +404,14 @@
     "ROTO": {
       "name": "Roto Pumps Ltd",
       "sector": null,
-      "close": 77.46,
+      "close": 77.29,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "ROLEXRINGS": {
       "name": "Rolex Rings Ltd",
       "sector": null,
-      "close": 194,
+      "close": 193.84,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
@@ -439,7 +446,7 @@
     "PVTBANIETF": {
       "name": "ICICI Prudential Nifty Private Bank ETF",
       "sector": null,
-      "close": 31.73,
+      "close": 31.6,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -467,7 +474,7 @@
     "PDSL": {
       "name": "PDS Ltd",
       "sector": null,
-      "close": 447,
+      "close": 442.95,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -594,6 +601,13 @@
       "name": "Wockhardt Limited",
       "sector": null,
       "close": 2237,
+      "flag": "Watch",
+      "trend_template_score": "7/8"
+    },
+    "NRBBEARING": {
+      "name": "Nrb Bearing Limited",
+      "sector": null,
+      "close": 516.1,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
