@@ -1,11 +1,18 @@
 {
-  "run_time": "2026-12-30 16:44 IST",
-  "run_epoch": 1798629255.2144184,
+  "run_time": "2026-12-30 23:24 IST",
+  "run_epoch": 1798653293.8608325,
   "tickers": {
     "MEESHO": {
       "name": "Meesho Ltd",
       "sector": null,
       "close": 274.35,
+      "flag": "Trend",
+      "trend_template_score": "8/8"
+    },
+    "LENSKART": {
+      "name": "Lenskart Solutions Ltd",
+      "sector": null,
+      "close": 745,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -33,7 +40,7 @@
     "INDGN": {
       "name": "Indegene Ltd",
       "sector": null,
-      "close": 712.1,
+      "close": 711.2,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -47,7 +54,7 @@
     "STEELCAS": {
       "name": "Steelcast Ltd",
       "sector": null,
-      "close": 363.2,
+      "close": 364,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
@@ -114,6 +121,13 @@
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
+    "WOCKPHARMA": {
+      "name": "Wockhardt Limited",
+      "sector": null,
+      "close": 2313.1,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
+    },
     "BAJFINANCE": {
       "name": "Bajaj Finance Limited",
       "sector": null,
@@ -124,7 +138,7 @@
     "ORIENTHOT": {
       "name": "Oriental Hotels Limited",
       "sector": null,
-      "close": 182.62,
+      "close": 182.99,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -145,7 +159,7 @@
     "MOCAPITAL": {
       "name": "Motilal Oswal Nifty Capital Market ETF",
       "sector": null,
-      "close": 60.47,
+      "close": 60.24,
       "flag": "Watch",
       "trend_template_score": "2/2"
     },
@@ -194,14 +208,14 @@
     "PROTEAN": {
       "name": "Protean eGov Technologies Ltd",
       "sector": null,
-      "close": 686,
+      "close": 686.75,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
     "AGARWALEYE": {
       "name": "Dr Agarwals Health Care Ltd",
       "sector": null,
-      "close": 574.4,
+      "close": 575.75,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -229,14 +243,14 @@
     "MOREALTY": {
       "name": "Motilal Oswal Nifty Realty ETF",
       "sector": null,
-      "close": 93.48,
+      "close": 93.26,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
     "HEALTHIETF": {
       "name": "ICICI Prudential Healthcare ETF",
       "sector": null,
-      "close": 197,
+      "close": 195.52,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -278,7 +292,7 @@
     "VIJAYA": {
       "name": "Vijaya Diagnostic Centre Ltd",
       "sector": null,
-      "close": 1542,
+      "close": 1534.2,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
@@ -306,14 +320,14 @@
     "BOROLTD": {
       "name": "Borosil Ltd",
       "sector": null,
-      "close": 310.1,
+      "close": 312.95,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "PVTBANIETF": {
       "name": "ICICI Prudential Nifty Private Bank ETF",
       "sector": null,
-      "close": 31.5,
+      "close": 31.48,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -355,7 +369,7 @@
     "MENONBE": {
       "name": "Menon Bearings Limited",
       "sector": null,
-      "close": 357,
+      "close": 352.2,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -379,6 +393,13 @@
       "close": 1140.4,
       "flag": "Watch",
       "trend_template_score": "8/8"
+    },
+    "FILATEX": {
+      "name": "Filatex India Limited",
+      "sector": null,
+      "close": 104.95,
+      "flag": "Watch",
+      "trend_template_score": "7/8"
     },
     "PERSISTENT": {
       "name": "Persistent Systems Limited",
@@ -418,7 +439,7 @@
     "MMFL": {
       "name": "Mm Forgings Limited",
       "sector": null,
-      "close": 684.9,
+      "close": 681.5,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -439,7 +460,7 @@
     "ICIL": {
       "name": "Indo Count Industries Limited",
       "sector": null,
-      "close": 670.8,
+      "close": 666.45,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -447,13 +468,6 @@
       "name": "Poonawalla Fincorp Ltd",
       "sector": null,
       "close": 525.55,
-      "flag": "Watch",
-      "trend_template_score": "8/8"
-    },
-    "PETRONET": {
-      "name": "Petronet Lng Limited",
-      "sector": null,
-      "close": 335.1,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -551,7 +565,7 @@
     "HINDOILEXP": {
       "name": "Hindustan Oil Exploration Company Limited",
       "sector": null,
-      "close": 203.22,
+      "close": 202.67,
       "flag": "Watch",
       "trend_template_score": "8/8"
     }
