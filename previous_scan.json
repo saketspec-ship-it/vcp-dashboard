@@ -1,6 +1,6 @@
 {
-  "run_time": "2026-12-31 17:02 IST",
-  "run_epoch": 1798716722.133425,
+  "run_time": "2026-12-31 23:31 IST",
+  "run_epoch": 1798740107.7328513,
   "tickers": {
     "MEESHO": {
       "name": "Meesho Ltd",
@@ -68,7 +68,14 @@
     "ASKAUTOLTD": {
       "name": "ASK Automotive Ltd",
       "sector": null,
-      "close": 623.05,
+      "close": 627,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
+    },
+    "ESAFSFB": {
+      "name": "ESAF Small Finance Bank Ltd",
+      "sector": null,
+      "close": 41.8,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
@@ -96,7 +103,7 @@
     "NGIL": {
       "name": "Nakoda Group of Industries Ltd",
       "sector": null,
-      "close": 49.5,
+      "close": 49.16,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -159,7 +166,7 @@
     "ALICON": {
       "name": "Alicon Castalloy Limited",
       "sector": null,
-      "close": 1085,
+      "close": 1095.7,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -170,10 +177,17 @@
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
+    "SOLARINDS": {
+      "name": "Solar Industries India Limited",
+      "sector": null,
+      "close": 20250,
+      "flag": "Trend",
+      "trend_template_score": "7/8"
+    },
     "ICIL": {
       "name": "Indo Count Industries Limited",
       "sector": null,
-      "close": 686.95,
+      "close": 685.95,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -299,7 +313,7 @@
     "HEALTHIETF": {
       "name": "ICICI Prudential Healthcare ETF",
       "sector": null,
-      "close": 196,
+      "close": 194.9,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -313,21 +327,21 @@
     "AARTIPHARM": {
       "name": "Aarti Pharmalabs Ltd",
       "sector": null,
-      "close": 1171.8,
+      "close": 1168.7,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "MANOMAY": {
       "name": "Manomay Tex India Ltd",
       "sector": null,
-      "close": 294,
+      "close": 291.95,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
     "HDFCPVTBAN": {
       "name": "HDFC Nifty Private Bank ETF",
       "sector": null,
-      "close": 31.95,
+      "close": 31.83,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -362,14 +376,14 @@
     "BOROLTD": {
       "name": "Borosil Ltd",
       "sector": null,
-      "close": 310.3,
+      "close": 309.2,
       "flag": "Watch",
       "trend_template_score": "7/8"
     },
     "PVTBANIETF": {
       "name": "ICICI Prudential Nifty Private Bank ETF",
       "sector": null,
-      "close": 31.7,
+      "close": 31.66,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -411,7 +425,7 @@
     "PDSL": {
       "name": "PDS Ltd",
       "sector": null,
-      "close": 442.8,
+      "close": 443.85,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -446,7 +460,7 @@
     "MMFL": {
       "name": "Mm Forgings Limited",
       "sector": null,
-      "close": 706,
+      "close": 702.5,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -533,6 +547,13 @@
       "close": 203.61,
       "flag": "Watch",
       "trend_template_score": "8/8"
+    },
+    "SBCL": {
+      "name": "Shivalik Bimetal Controls Ltd",
+      "sector": null,
+      "close": 378.6,
+      "flag": "Away",
+      "trend_template_score": "2/8"
     }
   }
 }
