@@ -1,11 +1,11 @@
 {
-  "run_time": "2027-01-01 17:18 IST",
-  "run_epoch": 1798804090.2509806,
+  "run_time": "2027-01-01 23:54 IST",
+  "run_epoch": 1798827872.317146,
   "tickers": {
     "MOCAPITAL": {
       "name": "Motilal Oswal Nifty Capital Market ETF",
       "sector": null,
-      "close": 61.92,
+      "close": 61.86,
       "flag": "Trend",
       "trend_template_score": "2/2"
     },
@@ -33,21 +33,21 @@
     "ARFIN": {
       "name": "Arfin India Ltd",
       "sector": null,
-      "close": 119.5,
+      "close": 119.83,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "SAMBHV": {
       "name": "Sambhv Steel Tubes Ltd",
       "sector": null,
-      "close": 186,
+      "close": 186.06,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
     "QPOWER": {
       "name": "Quality Power Electrical Equipments Ltd",
       "sector": null,
-      "close": 1743,
+      "close": 1742.9,
       "flag": "Trend",
       "trend_template_score": "7/8"
     },
@@ -75,7 +75,7 @@
     "ABDL": {
       "name": "Allied Blenders & Distillers Ltd",
       "sector": null,
-      "close": 840,
+      "close": 839.7,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -110,7 +110,7 @@
     "SPORTKING": {
       "name": "Sportking India Ltd",
       "sector": null,
-      "close": 241,
+      "close": 241.27,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -145,7 +145,7 @@
     "PVTBANIETF": {
       "name": "ICICI Prudential Nifty Private Bank ETF",
       "sector": null,
-      "close": 31.9,
+      "close": 31.78,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -201,7 +201,7 @@
     "NITINSPIN": {
       "name": "Nitin Spinners Limited",
       "sector": null,
-      "close": 768,
+      "close": 760.55,
       "flag": "Trend",
       "trend_template_score": "8/8"
     },
@@ -313,7 +313,7 @@
     "HEALTHIETF": {
       "name": "ICICI Prudential Healthcare ETF",
       "sector": null,
-      "close": 197.03,
+      "close": 195.85,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -327,7 +327,7 @@
     "AARTIPHARM": {
       "name": "Aarti Pharmalabs Ltd",
       "sector": null,
-      "close": 1176.9,
+      "close": 1179.3,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -348,7 +348,7 @@
     "PHARMABEES": {
       "name": "Nippon India NIFTY Pharma ETF Growth Plan",
       "sector": null,
-      "close": 32.2,
+      "close": 32.17,
       "flag": "Watch",
       "trend_template_score": "8/8"
     },
@@ -512,6 +512,13 @@
       "close": 203.83,
       "flag": "Watch",
       "trend_template_score": "8/8"
+    },
+    "SBCL": {
+      "name": "Shivalik Bimetal Controls Ltd",
+      "sector": null,
+      "close": 376.65,
+      "flag": "Away",
+      "trend_template_score": "2/8"
     }
   }
 }
