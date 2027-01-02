@@ -1,6 +1,6 @@
 {
-  "run_time": "2027-01-02 16:17 IST",
-  "run_epoch": 1798886872.0336022,
+  "run_time": "2027-01-02 22:31 IST",
+  "run_epoch": 1798909299.9378579,
   "tickers": {
     "MOCAPITAL": {
       "name": "Motilal Oswal Nifty Capital Market ETF",
@@ -512,13 +512,6 @@
       "close": 203.83,
       "flag": "Watch",
       "trend_template_score": "8/8"
-    },
-    "SBCL": {
-      "name": "Shivalik Bimetal Controls Ltd",
-      "sector": null,
-      "close": 376.65,
-      "flag": "Away",
-      "trend_template_score": "2/8"
     }
   }
 }
